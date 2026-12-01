@@ -93,23 +93,26 @@ function App() {
               </div>
             )}
           </div>
-          <div className="flex flex-col px-8 md:p-0 md:flex-row md:items-center md:justify-center gap-5">
+          <div className="flex flex-col mt-4 px-8 md:p-0 md:flex-row md:items-center md:justify-center gap-5">
             <div className="flex items-center gap-2">
               {Check("h-[24px] w-[24px]")}
-              <span>Fully insured</span>
-            </div>
-            <div className="flex items-center gap-2">
-              {Check("h-[24px] w-[24px]")} <span>DBS checked</span>
-            </div>
-            <div className="flex items-center gap-2">
-              {Check("h-[24px] w-[24px]")} <span>Safeguarding trained</span>
-            </div>
-            <div className="flex items-center gap-2">
-              {Check("h-[24px] w-[24px]")} <span>Great testimonials</span>
+              <span className="leading-5">Fully insured</span>
             </div>
             <div className="flex items-center gap-2">
               {Check("h-[24px] w-[24px]")}{" "}
-              <span>A microprovider you can trust</span>
+              <span className="leading-5">DBS checked</span>
+            </div>
+            <div className="flex items-center gap-2">
+              {Check("h-[24px] w-[24px]")}{" "}
+              <span className="leading-5">Safeguarding trained</span>
+            </div>
+            <div className="flex items-center gap-2">
+              {Check("h-[24px] w-[24px]")}{" "}
+              <span className="leading-5">Great testimonials</span>
+            </div>
+            <div className="flex items-center gap-2">
+              {Check("h-[24px] w-[24px]")}{" "}
+              <span className="leading-5">A microprovider you can trust</span>
             </div>
           </div>
         </div>
