@@ -50,13 +50,33 @@ function App() {
 
   return (
     <div className="font-default flex flex-col items-center justify-center">
+      <div className="bg-teal w-full flex flex-col">
+        <Logo className="h-[150px] md:h-[200px] lg:h-[250px] mt-[20px] mb-[25px]" />
+        <div className="flex justify-center text-[#fff8cb] text-sm md:text-md lg:text-lg gap-2 sm:gap-4 md:gap-12">
+          <a className="text-white" href="#aboutMe">
+            about me
+          </a>
+          |
+          <a className="text-white" href="#services">
+            services
+          </a>
+          |
+          <a className="text-white" href="#contact">
+            contact
+          </a>
+          |
+          <a className="text-white" href="#testimonials">
+            testimonials
+          </a>
+        </div>
+      </div>
       <div className="bg-teal w-full flex justify-center">
         <div
           id="aboutMe"
-          className="bg-teal pt-5 py-0 px-5 custom1200:min-h-[770px] w-full max-w-[1200px] flex items-center"
+          className="bg-teal pt-10 md:pt-15 lg:pt-20 py-0 px-5 custom1200:min-h-[770px] w-full max-w-[1200px] flex items-start"
         >
           <div className="flex items-baseline custom1200:items-end justify-center flex-col custom1200:flex-row">
-            <div className="bg-blue p-2 md:p-3 custom1200:p-4 custom1200:min-w-[550px] flex items-center justify-center rounded-[10%] rounded-b-none custom1200:rounded-bl-[10%]">
+            <div className="bg-blue sm:mb-[-10px] md:mb-0 p-2 md:p-3 custom1200:p-4 custom1200:min-w-[550px] flex items-center justify-center rounded-[10%] rounded-b-none custom1200:rounded-bl-[10%]">
               <img
                 className="max-xs:h-[90px] max-xs:w-[90px] h-[130px] w-[130px] md:h-[250px] md:w-[250px] custom1200:h-[520px] custom1200:w-[520px] rounded-[8%]"
                 src="/profile_pic.jpg"
@@ -65,7 +85,7 @@ function App() {
             <div className="flex flex-col justify-end p-l-10 space-y-2 max-xs:mt-[-44px] mt-[-50px] md:mt-[-85px] custom1200:mt-0">
               <Header
                 header="HelloImLara"
-                className="max-xs:w-[150px] w-[180px] md:w-[330px] custom1200:w-[70%] custom1200:min-w-[350px] custom1200:max-w-[500px] max-xs:ml-[115px] ml-[160px] md:ml-[290px] custom1200:ml-[20px] max-xs:mb-[10px] mb-[10px] custom1200:mb-[15px]"
+                className="max-xs:w-[150px] w-[180px] sm:w-[250px] md:w-[330px] custom1200:w-[70%] custom1200:min-w-[350px] custom1200:max-w-[500px] max-xs:ml-[115px] ml-[160px] md:ml-[290px] custom1200:ml-[20px] mb-[10px] custom1200:mb-[15px]"
               />
               <div className="min-h-[60%] bg-blue p-5 text-smokey-white text-l rounded-[20px] rounded-tl-none custom1200:rounded-bl-none custom1200:rounded-tl-none">
                 {aboutMe}
